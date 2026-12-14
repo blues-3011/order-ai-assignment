@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thêm Đơn hàng Mới</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm mb-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/html/orders">Hệ thống Phân loại & Quản lý Đơn hàng AI</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-white py-3">
+                        <h4 class="mb-0 fw-bold">Tạo Đơn hàng Mới</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="alert alert-info small mb-4">
+                            Mô hình Machine Learning sẽ tự động phân loại mức độ ưu tiên (<strong>High / Medium / Low</strong>) dựa trên mô tả đơn hàng. Nếu đơn ở mức <strong>High</strong>, OpenAI sẽ chạy nền tự động soạn email phản hồi.
+                        </div>
+
+                        <form action="/html/orders/create" method="post">
+                            <div class="mb-3">
+                                <label for="customer_name" class="form-label fw-semibold">Tên khách hàng <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="customer_name" name="customer_name"
+                                       placeholder="Ví dụ: Nguyễn Văn An" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="product_description" class="form-label fw-semibold">Mô tả sản phẩm / Yêu cầu giao hàng <span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="product_description" name="product_description" rows="4"
+                                          placeholder="Ví dụ: Giao hỏa tốc 10 laptop cho khách VIP khai trương ngày mai" required></textarea>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="status" class="form-label fw-semibold">Trạng thái ban đầu</label>
+                                <select class="form-select" id="status" name="status">
+                                    <option value="Pending" selected>Pending</option>
+                                    <option value="Processing">Processing</option>
+                                    <option value="Completed">Completed</option>
+                                </select>
+                            </div>
+
+                            <div class="d-flex justify-content-between">
+                                <a href="/html/orders" class="btn btn-outline-secondary">Quay lại</a>
+                                <button type="submit" class="btn btn-primary px-4">Lưu & Phân loại AI</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

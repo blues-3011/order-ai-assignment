@@ -1,0 +1,451 @@
+order_id,customer_name,product_description,priority,status
+1,Siêu thị Xanh Mart,15 chiếc balo laptop - đơn đặt hàng thông thường giao tận nơi trong 4 ngày,Medium,Pending
+2,Khách sạn Grand Plaza,5 máy photocopy văn phòng - cần gấp trong hôm nay cho sự kiện quan trọng,High,Pending
+3,Bùi Quốc Huy,"Đặt bộ dụng cụ sửa chữa gia đình, giao theo tuyến bình thường cho hộ gia đình",Medium,Completed
+4,Bệnh viện Đa khoa Tâm Đức,3 chiếc hộp đựng đồ mini thanh lý - hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được,Low,Completed
+5,Tập đoàn Thành Công,10 máy in laser tốc độ cao - high priority urgent shipment needed immediately today,High,Processing
+6,Công ty CP Minh Long,"Đặt tủ lạnh công nghiệp, cần gấp trong hôm nay cho sự kiện quan trọng",High,Completed
+7,Công ty TNHH Sao Việt,"Đặt 20 cuốn sổ tay ghi chép, đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn",Medium,Completed
+8,Công ty TNHH Sao Việt,6 chiếc lược chải tóc nhựa - no hurry budget delivery low priority small items,Low,Processing
+9,Khách sạn Grand Plaza,Thiết bị camera an ninh - giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP,High,Pending
+10,Lê Hoàng Cường,"Đặt 10 máy in laser tốc độ cao, giao hỏa tốc cho khách VIP khai trương ngày mai",High,Completed
+11,Bệnh viện Đa khoa Tâm Đức,"Đặt 5 máy photocopy văn phòng, giao hỏa tốc cho khách VIP khai trương ngày mai",High,Completed
+12,Tập đoàn Thành Công,15 chiếc balo laptop - giao hàng mức trung bình theo quy trình chuẩn của kho,Medium,Completed
+13,Trần Quốc Tuấn,6 chiếc lược chải tóc nhựa - khách không vội khi nào có chuyến thì gửi giúp,Low,Processing
+14,Trần Quốc Tuấn,20 ghế công thái học - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Processing
+15,Trường Quốc tế Horizon,30 túi vải không dệt khuyến mãi - cheap clearance items slow delivery whenever convenient,Low,Pending
+16,Tập đoàn Thành Công,8 bộ tai nghe chụp tai - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Processing
+17,Dương Mai Phương,10 dây sạc dự phòng thanh lý - giao hàng tiết kiệm thời gian thoải mái không cần gấp,Low,Completed
+18,Công ty CP Minh Long,"Đặt 30 áo đồng phục công ty, giao khẩn cấp ngay lập tức khách hàng VIP đang chờ",High,Pending
+19,Dương Mai Phương,"Đặt 3 chiếc vali kéo du lịch, giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc",Medium,Processing
+20,Phạm Lan Hương,4 quạt đứng điều khiển từ xa - giao theo tuyến bình thường cho hộ gia đình,Medium,Completed
+21,Tập đoàn Thành Công,15 bộ máy tính đồ họa - giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP,High,Processing
+22,Siêu thị Xanh Mart,"Đặt 10 bộ bàn phím chuột không dây, giao hàng chuẩn không cần hỏa tốc",Medium,Completed
+23,Trường Quốc tế Horizon,6 chiếc cốc nhựa uống nước - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Processing
+24,Hoàng Thị Em,Bộ router mạng doanh nghiệp - đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động,High,Completed
+25,Nhà hàng Hương Sen,"Đặt 2 bàn làm việc gỗ công nghiệp, vận chuyển thường trong tuần này cho văn phòng",Medium,Processing
+26,Trường Quốc tế Horizon,"Đặt 20 bao lì xì giấy, chọn gói vận chuyển siêu tiết kiệm chậm cũng được",Low,Completed
+27,Hoàng Thị Em,Bộ chén đĩa sứ 20 món - giao bình thường vào tuần sau theo lịch định kỳ,Medium,Pending
+28,Nguyễn Thị Khánh,5 chiếc ốp lưng điện thoại giá rẻ - giao hàng tiết kiệm thời gian thoải mái không cần gấp,Low,Completed
+29,Trần Quốc Tuấn,"Đặt bộ chén đĩa sứ 20 món, regular order normal delivery next week during office hours",Medium,Processing
+30,Vũ Đức Anh,"Đặt 10 hộp mực in văn phòng, vận chuyển thường trong tuần này cho văn phòng",Medium,Pending
+31,Nguyễn Văn An,"Đặt 10 dây sạc dự phòng thanh lý, hàng giá rẻ không gấp lúc nào tiện thì giao",Low,Completed
+32,Lý Gia Bảo,"Đặt tủ lạnh công nghiệp, yêu cầu giao nhanh nhất có thể trước 17h chiều nay",High,Processing
+33,Trần Quốc Tuấn,"Đặt lô mỹ phẩm cao cấp, đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động",High,Processing
+34,Lý Gia Bảo,10 máy in laser tốc độ cao - rush order same-day delivery critical priority for executive,High,Pending
+35,Siêu thị Xanh Mart,100 hộp bánh trung thu đặc biệt - giao hỏa tốc cho khách VIP khai trương ngày mai,High,Completed
+36,Nguyễn Văn An,20 ghế công thái học - đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp,High,Processing
+37,Công ty CP Minh Long,"Đặt 20 ghế công thái học, giao khẩn cấp ngay lập tức khách hàng VIP đang chờ",High,Completed
+38,Ngô Thanh Long,"Đặt 2 ghế xoay văn phòng, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Processing
+39,Ngô Thanh Long,"Đặt 4 quạt đứng điều khiển từ xa, regular order normal delivery next week during office hours",Medium,Processing
+40,Nguyễn Thị Khánh,"Đặt 20 móc khóa nhựa lưu niệm, hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được",Low,Processing
+41,Công ty Công nghệ Á Châu,5 chiếc ốp lưng điện thoại giá rẻ - đơn hàng khuyến mãi thanh lý không vội,Low,Pending
+42,Hoàng Thị Em,"Đặt 20 móc khóa nhựa lưu niệm, cheap clearance items slow delivery whenever convenient",Low,Pending
+43,Nguyễn Thị Khánh,5 chiếc ốp lưng điện thoại giá rẻ - giao chậm tiết kiệm cước phí thấp nhất,Low,Processing
+44,Trường Quốc tế Horizon,Hệ thống âm thanh hội trường - rush order same-day delivery critical priority for executive,High,Processing
+45,Vũ Đức Anh,"Đặt 15 bộ máy tính đồ họa, ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo",High,Processing
+46,Lý Gia Bảo,10 móc treo quần áo nhựa - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Processing
+47,Lê Hoàng Cường,5 tấm thảm trải sàn phòng khách - regular order normal delivery next week during office hours,Medium,Pending
+48,Khách sạn Grand Plaza,"Đặt 2 bàn làm việc gỗ công nghiệp, giao theo tuyến bình thường cho hộ gia đình",Medium,Pending
+49,Trần Thị Bình,15 cục tẩy văn phòng - cheap clearance items slow delivery whenever convenient,Low,Completed
+50,Bùi Quốc Huy,"Đặt thiết bị camera an ninh, giao hàng hỏa tốc nội thành ngay trong ngày",High,Processing
+51,Công ty TNHH Sao Việt,3 máy lọc không khí gia đình - vận chuyển thường trong tuần này cho văn phòng,Medium,Completed
+52,Trường Quốc tế Horizon,"Đặt bộ thiết bị livestream chuyên nghiệp, đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động",High,Pending
+53,Đỗ Thùy Linh,"Đặt 5 máy chiếu hội nghị, cần giao gấp ngay lập tức không được trễ hẹn VIP",High,Pending
+54,Nguyễn Thị Khánh,"Đặt 15 cục tẩy văn phòng, no hurry budget delivery low priority small items",Low,Processing
+55,Bùi Quốc Huy,6 chiếc ấm siêu tốc - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Completed
+56,Bùi Quốc Huy,"Đặt 5 thùng giấy A4 văn phòng, giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được",Medium,Pending
+57,Hoàng Thị Em,8 bộ tai nghe chụp tai - đơn hàng tiêu chuẩn giao giờ hành chính,Medium,Pending
+58,Nhà hàng Hương Sen,50 phần quà sự kiện - giao hàng hỏa tốc nội thành ngay trong ngày,High,Processing
+59,Lê Hoàng Cường,8 chiếc quạt cầm tay nhựa - low cost economy shipping no rush whenever available,Low,Completed
+60,Công ty TNHH Sao Việt,"Đặt 10 bình giữ nhiệt inox, giao hàng chuẩn không cần hỏa tốc",Medium,Processing
+61,Phạm Lan Hương,"Đặt 15 cục tẩy văn phòng, không cần giao nhanh cứ đi tuyến tiết kiệm nhất",Low,Processing
+62,Tập đoàn Thành Công,"Đặt bộ dụng cụ sửa chữa gia đình, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Pending
+63,Nhà hàng Hương Sen,30 túi vải không dệt khuyến mãi - no hurry budget delivery low priority small items,Low,Processing
+64,Khách sạn Grand Plaza,Bộ dụng cụ sửa chữa gia đình - giao hàng mức trung bình theo quy trình chuẩn của kho,Medium,Processing
+65,Bùi Quốc Huy,20 điện thoại iPhone Pro Max - cần gấp trong hôm nay cho sự kiện quan trọng,High,Completed
+66,Nhà hàng Hương Sen,5 máy chiếu hội nghị - giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP,High,Pending
+67,Công ty CP Minh Long,"Đặt bộ nồi inox gia dụng, đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn",Medium,Processing
+68,Khách sạn Grand Plaza,"Đặt 15 cục tẩy văn phòng, đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần",Low,Completed
+69,Dương Mai Phương,"Đặt 50 phần quà sự kiện, ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo",High,Processing
+70,Lê Hoàng Cường,25 túi zip đựng đồ nhỏ - hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được,Low,Processing
+71,Lý Gia Bảo,"Đặt 20 bao lì xì giấy, khách không vội khi nào có chuyến thì gửi giúp",Low,Completed
+72,Ngô Thanh Long,5 tấm thảm trải sàn phòng khách - giao hàng mức trung bình theo quy trình chuẩn của kho,Medium,Pending
+73,Lý Gia Bảo,"Đặt 50 tờ sticker trang trí, đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần",Low,Completed
+74,Lý Gia Bảo,10 máy in laser tốc độ cao - đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp,High,Processing
+75,Hoàng Thị Em,"Đặt 10 laptop Dell XPS, cần giao gấp ngay lập tức không được trễ hẹn VIP",High,Processing
+76,Lý Gia Bảo,"Đặt 4 miếng lót chuột phổ thông, giao hàng tiết kiệm thời gian thoải mái không cần gấp",Low,Processing
+77,Hoàng Thị Em,5 thùng giấy A4 văn phòng - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Processing
+78,Phạm Minh Dũng,"Đặt 15 chiếc balo laptop, giao hàng chuẩn không cần hỏa tốc",Medium,Pending
+79,Khách sạn Grand Plaza,6 chiếc ấm siêu tốc - đơn hàng tiêu chuẩn giao giờ hành chính,Medium,Processing
+80,Bùi Quốc Huy,20 điện thoại iPhone Pro Max - đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động,High,Completed
+81,Dương Mai Phương,"Đặt 5 máy photocopy văn phòng, high priority urgent shipment needed immediately today",High,Processing
+82,Khách sạn Grand Plaza,"Đặt 8 chiếc quạt cầm tay nhựa, cheap clearance items slow delivery whenever convenient",Low,Pending
+83,Công ty TNHH Sao Việt,8 chiếc kẹp tài liệu nhựa - giao chậm tiết kiệm cước phí thấp nhất,Low,Completed
+84,Công ty TNHH Sao Việt,5 chiếc ốp lưng điện thoại giá rẻ - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Processing
+85,Nhà hàng Hương Sen,"Đặt 50 phần quà sự kiện, cần gấp trong hôm nay cho sự kiện quan trọng",High,Processing
+86,Tập đoàn Thành Công,"Đặt 4 quạt đứng điều khiển từ xa, giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc",Medium,Completed
+87,Phạm Lan Hương,"Đặt 5 chiếc đèn bàn học chống cận, giao hàng chuẩn không cần hỏa tốc",Medium,Pending
+88,Dương Mai Phương,"Đặt 5 tấm thảm trải sàn phòng khách, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Completed
+89,Nhà hàng Hương Sen,"Đặt 5 máy chiếu hội nghị, rush order same-day delivery critical priority for executive",High,Pending
+90,Công ty Công nghệ Á Châu,2 ghế xoay văn phòng - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Processing
+91,Siêu thị Xanh Mart,"Đặt 25 túi zip đựng đồ nhỏ, chọn gói vận chuyển siêu tiết kiệm chậm cũng được",Low,Pending
+92,Trần Quốc Tuấn,"Đặt 5 thùng giấy A4 văn phòng, đơn hàng tiêu chuẩn giao giờ hành chính",Medium,Completed
+93,Siêu thị Xanh Mart,"Đặt 12 hộp bút bi và văn phòng phẩm, standard shipping delivery within 3 to 5 business days",Medium,Pending
+94,Trường Quốc tế Horizon,15 chiếc balo laptop - giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được,Medium,Completed
+95,Ngô Thanh Long,"Đặt 10 máy in laser tốc độ cao, giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP",High,Completed
+96,Bùi Quốc Huy,10 laptop Dell XPS - giao hàng hỏa tốc nội thành ngay trong ngày,High,Pending
+97,Phạm Minh Dũng,4 chiếc loa bluetooth mini - đơn hàng tiêu chuẩn giao giờ hành chính,Medium,Processing
+98,Công ty TNHH Sao Việt,"Đặt 15 chiếc bút chì gỗ, low cost economy shipping no rush whenever available",Low,Processing
+99,Trần Thị Bình,"Đặt 15 bộ máy tính đồ họa, cần gấp trong hôm nay cho sự kiện quan trọng",High,Processing
+100,Siêu thị Xanh Mart,10 miếng dán màn hình giá rẻ - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Completed
+101,Lý Gia Bảo,"Đặt 15 chiếc balo laptop, normal priority standard order for regular customer",Medium,Pending
+102,Phạm Minh Dũng,"Đặt hệ thống âm thanh hội trường, cần gấp trong hôm nay cho sự kiện quan trọng",High,Completed
+103,Ngô Thanh Long,Lô mỹ phẩm cao cấp - giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP,High,Completed
+104,Trường Quốc tế Horizon,"Đặt 5 thùng giấy A4 văn phòng, giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc",Medium,Pending
+105,Đỗ Thùy Linh,"Đặt 4 miếng lót chuột phổ thông, cheap clearance items slow delivery whenever convenient",Low,Pending
+106,Trần Thị Bình,"Đặt 5 máy chủ Server HP, rush order same-day delivery critical priority for executive",High,Completed
+107,Tập đoàn Thành Công,5 máy chủ Server HP - giao hàng hỏa tốc nội thành ngay trong ngày,High,Processing
+108,Đặng Ngọc Hà,"Đặt 6 chiếc ấm siêu tốc, vận chuyển gói tiêu chuẩn phí ship bình thường",Medium,Processing
+109,Phạm Minh Dũng,6 chiếc cốc nhựa uống nước - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Processing
+110,Trần Thị Bình,Lô mỹ phẩm cao cấp - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Processing
+111,Khách sạn Grand Plaza,Bộ nồi inox gia dụng - giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được,Medium,Pending
+112,Nhà hàng Hương Sen,Tủ lạnh công nghiệp - urgent express delivery for VIP client opening tomorrow,High,Processing
+113,Khách sạn Grand Plaza,12 hộp bút bi và văn phòng phẩm - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Pending
+114,Tập đoàn Thành Công,Hệ thống âm thanh hội trường - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Completed
+115,Công ty CP Minh Long,2 ghế xoay văn phòng - giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc,Medium,Pending
+116,Phạm Lan Hương,"Đặt 50 phần quà sự kiện, high priority urgent shipment needed immediately today",High,Pending
+117,Trường Quốc tế Horizon,20 màn hình gaming 4K - urgent express delivery for VIP client opening tomorrow,High,Pending
+118,Nguyễn Văn An,10 bộ bàn phím chuột không dây - standard shipping delivery within 3 to 5 business days,Medium,Completed
+119,Bệnh viện Đa khoa Tâm Đức,5 thùng giấy A4 văn phòng - giao theo tuyến bình thường cho hộ gia đình,Medium,Completed
+120,Công ty TNHH Sao Việt,"Đặt 8 bộ tai nghe chụp tai, giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc",Medium,Completed
+121,Lý Gia Bảo,"Đặt 20 ghế công thái học, giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP",High,Completed
+122,Trần Thị Bình,"Đặt 8 chiếc kẹp tài liệu nhựa, khách không vội khi nào có chuyến thì gửi giúp",Low,Pending
+123,Phạm Lan Hương,"Đặt 4 quạt đứng điều khiển từ xa, normal priority standard order for regular customer",Medium,Pending
+124,Bệnh viện Đa khoa Tâm Đức,12 đôi tất cotton cơ bản - đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên,Low,Completed
+125,Vũ Đức Anh,8 chiếc quạt cầm tay nhựa - đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần,Low,Processing
+126,Nguyễn Thị Khánh,8 bộ tai nghe chụp tai - giao hàng mức trung bình theo quy trình chuẩn của kho,Medium,Processing
+127,Phạm Lan Hương,"Đặt 20 cuốn sổ tay ghi chép, vận chuyển thường trong tuần này cho văn phòng",Medium,Completed
+128,Khách sạn Grand Plaza,4 miếng lót chuột phổ thông - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Processing
+129,Công ty CP Minh Long,20 móc khóa nhựa lưu niệm - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Processing
+130,Đỗ Thùy Linh,50 tờ sticker trang trí - đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được,Low,Completed
+131,Công ty CP Minh Long,15 bộ máy tính đồ họa - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Processing
+132,Nguyễn Thị Khánh,Bộ thiết bị livestream chuyên nghiệp - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Completed
+133,Lý Gia Bảo,"Đặt 10 móc treo quần áo nhựa, low cost economy shipping no rush whenever available",Low,Pending
+134,Công ty Công nghệ Á Châu,"Đặt 5 chiếc đèn bàn học chống cận, normal priority standard order for regular customer",Medium,Pending
+135,Phạm Lan Hương,"Đặt 30 áo đồng phục công ty, cần gấp trong hôm nay cho sự kiện quan trọng",High,Completed
+136,Nguyễn Thị Khánh,100 hộp bánh trung thu đặc biệt - cực kỳ khẩn cấp cần xử lý ngay để kịp deadline,High,Processing
+137,Đỗ Thùy Linh,"Đặt 100 hộp bánh trung thu đặc biệt, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Processing
+138,Nhà hàng Hương Sen,"Đặt 20 ghế công thái học, cần giao gấp ngay lập tức không được trễ hẹn VIP",High,Completed
+139,Bệnh viện Đa khoa Tâm Đức,"Đặt 10 bình giữ nhiệt inox, standard shipping delivery within 3 to 5 business days",Medium,Processing
+140,Phạm Minh Dũng,5 tấm thảm trải sàn phòng khách - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Processing
+141,Trần Thị Bình,"Đặt 30 túi vải không dệt khuyến mãi, không gấp có thể gom đơn giao vào cuối tháng",Low,Pending
+142,Bùi Quốc Huy,"Đặt bộ chén đĩa sứ 20 món, giao theo tuyến bình thường cho hộ gia đình",Medium,Processing
+143,Trần Thị Bình,"Đặt 2 ghế xoay văn phòng, đơn đặt hàng thông thường giao tận nơi trong 4 ngày",Medium,Processing
+144,Đỗ Thùy Linh,Bộ chén đĩa sứ 20 món - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Pending
+145,Khách sạn Grand Plaza,"Đặt 20 màn hình gaming 4K, đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp",High,Completed
+146,Lê Hoàng Cường,12 hộp bút bi và văn phòng phẩm - giao hàng chuẩn không cần hỏa tốc,Medium,Pending
+147,Công ty TNHH Sao Việt,Lô mỹ phẩm cao cấp - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Pending
+148,Bệnh viện Đa khoa Tâm Đức,"Đặt 10 móc treo quần áo nhựa, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Completed
+149,Nguyễn Văn An,100 hộp bánh trung thu đặc biệt - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Completed
+150,Khách sạn Grand Plaza,20 ghế công thái học - đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động,High,Processing
+151,Công ty CP Minh Long,"Đặt 20 màn hình gaming 4K, giao hỏa tốc cho khách VIP khai trương ngày mai",High,Processing
+152,Bùi Quốc Huy,"Đặt 3 máy lọc không khí gia đình, đơn văn phòng phẩm thông thường giao trong vài ngày tới",Medium,Completed
+153,Lê Hoàng Cường,5 máy chủ Server HP - đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động,High,Processing
+154,Đỗ Thùy Linh,"Đặt 10 laptop Dell XPS, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Pending
+155,Khách sạn Grand Plaza,"Đặt 5 máy chiếu hội nghị, đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động",High,Completed
+156,Đỗ Thùy Linh,Hệ thống âm thanh hội trường - cực kỳ khẩn cấp cần xử lý ngay để kịp deadline,High,Processing
+157,Công ty Công nghệ Á Châu,Bộ nồi inox gia dụng - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Completed
+158,Bùi Quốc Huy,"Đặt 5 máy photocopy văn phòng, giao hàng hỏa tốc nội thành ngay trong ngày",High,Pending
+159,Lý Gia Bảo,30 áo đồng phục công ty - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Pending
+160,Công ty Công nghệ Á Châu,"Đặt 4 miếng lót chuột phổ thông, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Completed
+161,Dương Mai Phương,"Đặt 2 bàn làm việc gỗ công nghiệp, đơn văn phòng phẩm thông thường giao trong vài ngày tới",Medium,Pending
+162,Ngô Thanh Long,5 khăn lau bàn đa năng - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Completed
+163,Nguyễn Văn An,Hộp linh kiện thay thế máy sản xuất - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Pending
+164,Nguyễn Thị Khánh,3 chiếc vali kéo du lịch - normal priority standard order for regular customer,Medium,Processing
+165,Phạm Lan Hương,20 bao lì xì giấy - đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần,Low,Completed
+166,Siêu thị Xanh Mart,Hệ thống âm thanh hội trường - đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động,High,Processing
+167,Dương Mai Phương,"Đặt lô hàng thiết bị y tế, giao hỏa tốc cho khách VIP khai trương ngày mai",High,Pending
+168,Khách sạn Grand Plaza,10 bình giữ nhiệt inox - đơn đặt hàng thông thường giao tận nơi trong 4 ngày,Medium,Completed
+169,Công ty Công nghệ Á Châu,5 chiếc đèn bàn học chống cận - regular order normal delivery next week during office hours,Medium,Processing
+170,Tập đoàn Thành Công,"Đặt 15 cục tẩy văn phòng, hàng giá rẻ không gấp lúc nào tiện thì giao",Low,Processing
+171,Công ty TNHH Sao Việt,2 ghế xoay văn phòng - đơn hàng tiêu chuẩn giao giờ hành chính,Medium,Completed
+172,Bệnh viện Đa khoa Tâm Đức,20 ghế công thái học - high priority urgent shipment needed immediately today,High,Completed
+173,Lý Gia Bảo,"Đặt 20 ghế công thái học, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Processing
+174,Nguyễn Văn An,"Đặt 10 miếng dán màn hình giá rẻ, hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được",Low,Processing
+175,Dương Mai Phương,3 máy lọc không khí gia đình - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Completed
+176,Tập đoàn Thành Công,2 ghế xoay văn phòng - giao theo tuyến bình thường cho hộ gia đình,Medium,Completed
+177,Hoàng Thị Em,"Đặt 30 túi vải không dệt khuyến mãi, giao hàng tiết kiệm thời gian thoải mái không cần gấp",Low,Pending
+178,Siêu thị Xanh Mart,5 chiếc đèn bàn học chống cận - vận chuyển thường trong tuần này cho văn phòng,Medium,Completed
+179,Công ty TNHH Sao Việt,"Đặt 50 phần quà sự kiện, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Processing
+180,Nguyễn Văn An,"Đặt 10 máy in laser tốc độ cao, giao khẩn cấp ngay lập tức khách hàng VIP đang chờ",High,Pending
+181,Siêu thị Xanh Mart,6 chiếc cốc nhựa uống nước - giao hàng tiết kiệm thời gian thoải mái không cần gấp,Low,Pending
+182,Công ty CP Minh Long,"Đặt 5 thùng giấy A4 văn phòng, giao hàng chuẩn không cần hỏa tốc",Medium,Pending
+183,Dương Mai Phương,"Đặt 30 túi vải không dệt khuyến mãi, low cost economy shipping no rush whenever available",Low,Processing
+184,Vũ Đức Anh,10 bình giữ nhiệt inox - đơn văn phòng phẩm thông thường giao trong vài ngày tới,Medium,Processing
+185,Ngô Thanh Long,"Đặt 8 bộ tai nghe chụp tai, giao theo tuyến bình thường cho hộ gia đình",Medium,Completed
+186,Bệnh viện Đa khoa Tâm Đức,8 chiếc quạt cầm tay nhựa - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Completed
+187,Đặng Ngọc Hà,"Đặt lô hàng thiết bị y tế, yêu cầu giao nhanh nhất có thể trước 17h chiều nay",High,Completed
+188,Công ty TNHH Sao Việt,"Đặt 10 bộ bàn phím chuột không dây, đơn đặt hàng thông thường giao tận nơi trong 4 ngày",Medium,Pending
+189,Nguyễn Văn An,Tủ lạnh công nghiệp - giao hàng hỏa tốc nội thành ngay trong ngày,High,Pending
+190,Đỗ Thùy Linh,4 quạt đứng điều khiển từ xa - đơn đặt hàng thông thường giao tận nơi trong 4 ngày,Medium,Completed
+191,Khách sạn Grand Plaza,8 chiếc kẹp tài liệu nhựa - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Pending
+192,Lý Gia Bảo,4 miếng lót chuột phổ thông - giao chậm tiết kiệm cước phí thấp nhất,Low,Completed
+193,Khách sạn Grand Plaza,"Đặt lô hàng thiết bị y tế, giao hàng hỏa tốc nội thành ngay trong ngày",High,Completed
+194,Trần Thị Bình,12 đôi tất cotton cơ bản - đơn hàng khuyến mãi thanh lý không vội,Low,Pending
+195,Ngô Thanh Long,12 đôi tất cotton cơ bản - no hurry budget delivery low priority small items,Low,Processing
+196,Hoàng Thị Em,"Đặt 2 ghế xoay văn phòng, standard shipping delivery within 3 to 5 business days",Medium,Completed
+197,Nhà hàng Hương Sen,"Đặt 20 móc khóa nhựa lưu niệm, đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên",Low,Completed
+198,Ngô Thanh Long,"Đặt 20 điện thoại iPhone Pro Max, giao hàng hỏa tốc nội thành ngay trong ngày",High,Completed
+199,Trường Quốc tế Horizon,4 quạt đứng điều khiển từ xa - đơn văn phòng phẩm thông thường giao trong vài ngày tới,Medium,Processing
+200,Trần Quốc Tuấn,"Đặt 5 chiếc đèn bàn học chống cận, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Pending
+201,Lê Hoàng Cường,Hệ thống âm thanh hội trường - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Completed
+202,Lê Hoàng Cường,"Đặt 10 móc treo quần áo nhựa, đơn hàng khuyến mãi thanh lý không vội",Low,Pending
+203,Nguyễn Thị Khánh,6 chiếc ấm siêu tốc - giao theo tuyến bình thường cho hộ gia đình,Medium,Processing
+204,Công ty CP Minh Long,5 khăn lau bàn đa năng - đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên,Low,Pending
+205,Phạm Lan Hương,"Đặt 5 máy photocopy văn phòng, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Pending
+206,Hoàng Thị Em,"Đặt 10 dây sạc dự phòng thanh lý, hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được",Low,Processing
+207,Nguyễn Thị Khánh,20 bao lì xì giấy - no hurry budget delivery low priority small items,Low,Processing
+208,Công ty CP Minh Long,"Đặt 3 chiếc vali kéo du lịch, vận chuyển thường trong tuần này cho văn phòng",Medium,Completed
+209,Ngô Thanh Long,"Đặt bộ thiết bị livestream chuyên nghiệp, giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP",High,Processing
+210,Phạm Minh Dũng,"Đặt bộ dụng cụ sửa chữa gia đình, đơn văn phòng phẩm thông thường giao trong vài ngày tới",Medium,Completed
+211,Trần Quốc Tuấn,5 khăn lau bàn đa năng - no hurry budget delivery low priority small items,Low,Pending
+212,Phạm Minh Dũng,"Đặt lô mỹ phẩm cao cấp, high priority urgent shipment needed immediately today",High,Processing
+213,Công ty Công nghệ Á Châu,"Đặt 8 chiếc kẹp tài liệu nhựa, cheap clearance items slow delivery whenever convenient",Low,Completed
+214,Đặng Ngọc Hà,50 tờ sticker trang trí - cheap clearance items slow delivery whenever convenient,Low,Pending
+215,Nguyễn Văn An,50 tờ sticker trang trí - không gấp có thể gom đơn giao vào cuối tháng,Low,Pending
+216,Nguyễn Văn An,5 chiếc ốp lưng điện thoại giá rẻ - khách không vội khi nào có chuyến thì gửi giúp,Low,Pending
+217,Trường Quốc tế Horizon,"Đặt 4 chiếc loa bluetooth mini, giao hàng chuẩn không cần hỏa tốc",Medium,Completed
+218,Siêu thị Xanh Mart,"Đặt hộp linh kiện thay thế máy sản xuất, yêu cầu giao nhanh nhất có thể trước 17h chiều nay",High,Processing
+219,Trần Quốc Tuấn,"Đặt 10 móc treo quần áo nhựa, không cần giao nhanh cứ đi tuyến tiết kiệm nhất",Low,Completed
+220,Lê Hoàng Cường,"Đặt bộ router mạng doanh nghiệp, ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo",High,Processing
+221,Công ty TNHH Sao Việt,"Đặt 4 miếng lót chuột phổ thông, khách không vội khi nào có chuyến thì gửi giúp",Low,Processing
+222,Nguyễn Thị Khánh,"Đặt 20 móc khóa nhựa lưu niệm, đơn hàng khuyến mãi thanh lý không vội",Low,Processing
+223,Công ty Công nghệ Á Châu,"Đặt 20 điện thoại iPhone Pro Max, đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp",High,Pending
+224,Trường Quốc tế Horizon,Tủ lạnh công nghiệp - cực kỳ khẩn cấp cần xử lý ngay để kịp deadline,High,Pending
+225,Nguyễn Thị Khánh,"Đặt 10 hộp mực in văn phòng, giao hàng chuẩn không cần hỏa tốc",Medium,Completed
+226,Nguyễn Thị Khánh,"Đặt tủ lạnh công nghiệp, đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động",High,Pending
+227,Công ty Công nghệ Á Châu,"Đặt tủ lạnh công nghiệp, high priority urgent shipment needed immediately today",High,Pending
+228,Phạm Lan Hương,"Đặt thiết bị camera an ninh, cần gấp trong hôm nay cho sự kiện quan trọng",High,Completed
+229,Đặng Ngọc Hà,20 điện thoại iPhone Pro Max - cực kỳ khẩn cấp cần xử lý ngay để kịp deadline,High,Pending
+230,Dương Mai Phương,15 chiếc bút chì gỗ - cheap clearance items slow delivery whenever convenient,Low,Pending
+231,Trần Quốc Tuấn,5 máy chiếu hội nghị - cần gấp trong hôm nay cho sự kiện quan trọng,High,Pending
+232,Trần Quốc Tuấn,20 điện thoại iPhone Pro Max - rush order same-day delivery critical priority for executive,High,Pending
+233,Phạm Minh Dũng,"Đặt bộ router mạng doanh nghiệp, rush order same-day delivery critical priority for executive",High,Pending
+234,Lê Hoàng Cường,15 cục tẩy văn phòng - low cost economy shipping no rush whenever available,Low,Pending
+235,Phạm Minh Dũng,10 bình giữ nhiệt inox - giao theo tuyến bình thường cho hộ gia đình,Medium,Processing
+236,Siêu thị Xanh Mart,100 hộp bánh trung thu đặc biệt - high priority urgent shipment needed immediately today,High,Completed
+237,Phạm Minh Dũng,3 máy lọc không khí gia đình - regular order normal delivery next week during office hours,Medium,Processing
+238,Lê Hoàng Cường,20 bao lì xì giấy - đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên,Low,Processing
+239,Phạm Minh Dũng,25 túi zip đựng đồ nhỏ - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Pending
+240,Trần Quốc Tuấn,"Đặt 20 móc khóa nhựa lưu niệm, hàng giá rẻ không gấp lúc nào tiện thì giao",Low,Completed
+241,Siêu thị Xanh Mart,15 chiếc bút chì gỗ - đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được,Low,Completed
+242,Trần Thị Bình,10 bộ bàn phím chuột không dây - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Processing
+243,Công ty TNHH Sao Việt,"Đặt 10 móc treo quần áo nhựa, giao chậm tiết kiệm cước phí thấp nhất",Low,Completed
+244,Công ty TNHH Sao Việt,3 chiếc vali kéo du lịch - standard shipping delivery within 3 to 5 business days,Medium,Pending
+245,Trường Quốc tế Horizon,3 chiếc vali kéo du lịch - regular order normal delivery next week during office hours,Medium,Completed
+246,Phạm Lan Hương,Thiết bị camera an ninh - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Processing
+247,Tập đoàn Thành Công,Lô hàng thiết bị y tế - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Processing
+248,Lý Gia Bảo,12 hộp bút bi và văn phòng phẩm - đơn đặt hàng thông thường giao tận nơi trong 4 ngày,Medium,Completed
+249,Trần Thị Bình,6 chiếc cốc nhựa uống nước - cheap clearance items slow delivery whenever convenient,Low,Completed
+250,Đặng Ngọc Hà,15 chiếc bút chì gỗ - đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên,Low,Completed
+251,Nguyễn Thị Khánh,5 chiếc ốp lưng điện thoại giá rẻ - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Completed
+252,Trần Quốc Tuấn,"Đặt 25 túi zip đựng đồ nhỏ, low cost economy shipping no rush whenever available",Low,Pending
+253,Trần Quốc Tuấn,20 màn hình gaming 4K - cần gấp trong hôm nay cho sự kiện quan trọng,High,Processing
+254,Phạm Lan Hương,"Đặt 30 túi vải không dệt khuyến mãi, không cần giao nhanh cứ đi tuyến tiết kiệm nhất",Low,Processing
+255,Khách sạn Grand Plaza,"Đặt hệ thống âm thanh hội trường, high priority urgent shipment needed immediately today",High,Pending
+256,Phạm Lan Hương,"Đặt 3 chiếc hộp đựng đồ mini thanh lý, đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần",Low,Completed
+257,Phạm Minh Dũng,6 chiếc lược chải tóc nhựa - đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được,Low,Processing
+258,Phạm Lan Hương,12 hộp bút bi và văn phòng phẩm - giao theo tuyến bình thường cho hộ gia đình,Medium,Completed
+259,Hoàng Thị Em,"Đặt 8 chiếc quạt cầm tay nhựa, đơn hàng khuyến mãi thanh lý không vội",Low,Pending
+260,Siêu thị Xanh Mart,"Đặt 30 túi vải không dệt khuyến mãi, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Processing
+261,Công ty CP Minh Long,30 áo đồng phục công ty - giao hỏa tốc cho khách VIP khai trương ngày mai,High,Processing
+262,Nhà hàng Hương Sen,10 miếng dán màn hình giá rẻ - khách không vội khi nào có chuyến thì gửi giúp,Low,Processing
+263,Công ty Công nghệ Á Châu,"Đặt 20 bao lì xì giấy, giao hàng tiết kiệm thời gian thoải mái không cần gấp",Low,Pending
+264,Bùi Quốc Huy,6 chiếc ấm siêu tốc - giao bình thường vào tuần sau theo lịch định kỳ,Medium,Processing
+265,Lý Gia Bảo,20 cuốn sổ tay ghi chép - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Completed
+266,Công ty CP Minh Long,15 bộ máy tính đồ họa - khách VIP đặt gấp phục vụ lễ khai trương sáng mai,High,Processing
+267,Vũ Đức Anh,"Đặt 20 cuốn sổ tay ghi chép, giao theo tuyến bình thường cho hộ gia đình",Medium,Pending
+268,Lý Gia Bảo,Bộ dụng cụ sửa chữa gia đình - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Completed
+269,Công ty Công nghệ Á Châu,"Đặt 10 máy in laser tốc độ cao, urgent express delivery for VIP client opening tomorrow",High,Pending
+270,Lê Hoàng Cường,"Đặt 3 chiếc vali kéo du lịch, đơn hàng tiêu chuẩn giao giờ hành chính",Medium,Processing
+271,Khách sạn Grand Plaza,"Đặt 30 áo đồng phục công ty, urgent express delivery for VIP client opening tomorrow",High,Processing
+272,Siêu thị Xanh Mart,10 miếng dán màn hình giá rẻ - đơn hàng khuyến mãi thanh lý không vội,Low,Pending
+273,Trần Thị Bình,"Đặt 20 màn hình gaming 4K, giao khẩn cấp ngay lập tức khách hàng VIP đang chờ",High,Pending
+274,Hoàng Thị Em,12 hộp bút bi và văn phòng phẩm - giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc,Medium,Completed
+275,Lý Gia Bảo,15 chiếc bút chì gỗ - giao chậm tiết kiệm cước phí thấp nhất,Low,Pending
+276,Tập đoàn Thành Công,Bộ router mạng doanh nghiệp - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Completed
+277,Nguyễn Văn An,"Đặt bộ nồi inox gia dụng, normal priority standard order for regular customer",Medium,Pending
+278,Lý Gia Bảo,"Đặt bộ nồi inox gia dụng, standard shipping delivery within 3 to 5 business days",Medium,Pending
+279,Đặng Ngọc Hà,20 điện thoại iPhone Pro Max - urgent express delivery for VIP client opening tomorrow,High,Completed
+280,Trần Quốc Tuấn,"Đặt hộp linh kiện thay thế máy sản xuất, giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP",High,Completed
+281,Đỗ Thùy Linh,10 dây sạc dự phòng thanh lý - đơn hàng khuyến mãi thanh lý không vội,Low,Processing
+282,Bùi Quốc Huy,"Đặt 15 bộ máy tính đồ họa, giao hàng hỏa tốc nội thành ngay trong ngày",High,Pending
+283,Lý Gia Bảo,Hộp linh kiện thay thế máy sản xuất - urgent express delivery for VIP client opening tomorrow,High,Pending
+284,Khách sạn Grand Plaza,"Đặt bộ dụng cụ sửa chữa gia đình, đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn",Medium,Completed
+285,Hoàng Thị Em,"Đặt 100 hộp bánh trung thu đặc biệt, rush order same-day delivery critical priority for executive",High,Completed
+286,Công ty CP Minh Long,"Đặt 50 phần quà sự kiện, cần giao gấp ngay lập tức không được trễ hẹn VIP",High,Completed
+287,Công ty CP Minh Long,5 máy photocopy văn phòng - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Processing
+288,Lý Gia Bảo,20 ghế công thái học - cực kỳ khẩn cấp cần xử lý ngay để kịp deadline,High,Completed
+289,Công ty TNHH Sao Việt,"Đặt 5 thùng giấy A4 văn phòng, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Processing
+290,Bùi Quốc Huy,"Đặt 6 chiếc cốc nhựa uống nước, đơn hàng khuyến mãi thanh lý không vội",Low,Completed
+291,Ngô Thanh Long,100 hộp bánh trung thu đặc biệt - giao khẩn cấp ngay lập tức khách hàng VIP đang chờ,High,Pending
+292,Lý Gia Bảo,"Đặt 10 móc treo quần áo nhựa, đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần",Low,Processing
+293,Công ty Công nghệ Á Châu,"Đặt 10 miếng dán màn hình giá rẻ, giao chậm tiết kiệm cước phí thấp nhất",Low,Pending
+294,Tập đoàn Thành Công,15 chiếc balo laptop - standard shipping delivery within 3 to 5 business days,Medium,Pending
+295,Bệnh viện Đa khoa Tâm Đức,"Đặt thiết bị camera an ninh, đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động",High,Processing
+296,Phạm Lan Hương,6 chiếc ấm siêu tốc - normal priority standard order for regular customer,Medium,Completed
+297,Đặng Ngọc Hà,20 màn hình gaming 4K - cực kỳ khẩn cấp cần xử lý ngay để kịp deadline,High,Pending
+298,Bệnh viện Đa khoa Tâm Đức,3 chiếc hộp đựng đồ mini thanh lý - chọn gói vận chuyển siêu tiết kiệm chậm cũng được,Low,Pending
+299,Ngô Thanh Long,"Đặt 6 chiếc cốc nhựa uống nước, khách không vội khi nào có chuyến thì gửi giúp",Low,Pending
+300,Bệnh viện Đa khoa Tâm Đức,10 cuộn băng keo đóng hàng - giao chậm tiết kiệm cước phí thấp nhất,Low,Processing
+301,Vũ Đức Anh,20 móc khóa nhựa lưu niệm - đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần,Low,Processing
+302,Ngô Thanh Long,"Đặt 10 dây sạc dự phòng thanh lý, no hurry budget delivery low priority small items",Low,Processing
+303,Đặng Ngọc Hà,Thiết bị camera an ninh - high priority urgent shipment needed immediately today,High,Processing
+304,Nhà hàng Hương Sen,"Đặt 5 chiếc ốp lưng điện thoại giá rẻ, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Completed
+305,Công ty TNHH Sao Việt,"Đặt thiết bị camera an ninh, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Completed
+306,Đỗ Thùy Linh,4 miếng lót chuột phổ thông - low cost economy shipping no rush whenever available,Low,Completed
+307,Phạm Minh Dũng,"Đặt 3 máy lọc không khí gia đình, giao hàng chuẩn không cần hỏa tốc",Medium,Completed
+308,Phạm Minh Dũng,10 máy in laser tốc độ cao - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Completed
+309,Lê Hoàng Cường,"Đặt 12 đôi tất cotton cơ bản, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Pending
+310,Đỗ Thùy Linh,10 máy in laser tốc độ cao - cần gấp trong hôm nay cho sự kiện quan trọng,High,Processing
+311,Lý Gia Bảo,"Đặt 5 khăn lau bàn đa năng, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Completed
+312,Phạm Minh Dũng,"Đặt bộ router mạng doanh nghiệp, đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp",High,Processing
+313,Dương Mai Phương,"Đặt 15 chiếc bút chì gỗ, chọn gói vận chuyển siêu tiết kiệm chậm cũng được",Low,Completed
+314,Siêu thị Xanh Mart,"Đặt lô hàng thiết bị y tế, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Pending
+315,Lý Gia Bảo,"Đặt 25 túi zip đựng đồ nhỏ, đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên",Low,Processing
+316,Đặng Ngọc Hà,"Đặt hộp linh kiện thay thế máy sản xuất, khách VIP đặt gấp phục vụ lễ khai trương sáng mai",High,Pending
+317,Công ty CP Minh Long,"Đặt 10 bộ bàn phím chuột không dây, giao hàng mức trung bình theo quy trình chuẩn của kho",Medium,Processing
+318,Dương Mai Phương,Lô mỹ phẩm cao cấp - giao hỏa tốc cho khách VIP khai trương ngày mai,High,Completed
+319,Trường Quốc tế Horizon,"Đặt 15 bộ máy tính đồ họa, giao hỏa tốc cho khách VIP khai trương ngày mai",High,Completed
+320,Hoàng Thị Em,10 móc treo quần áo nhựa - khách không vội khi nào có chuyến thì gửi giúp,Low,Pending
+321,Hoàng Thị Em,10 laptop Dell XPS - đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp,High,Processing
+322,Bùi Quốc Huy,"Đặt 5 chiếc đèn bàn học chống cận, đơn văn phòng phẩm thông thường giao trong vài ngày tới",Medium,Completed
+323,Lê Hoàng Cường,5 tấm thảm trải sàn phòng khách - giao hàng tiêu chuẩn trong 3 đến 5 ngày làm việc,Medium,Pending
+324,Phạm Minh Dũng,20 ghế công thái học - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Processing
+325,Hoàng Thị Em,"Đặt 6 chiếc cốc nhựa uống nước, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Pending
+326,Khách sạn Grand Plaza,10 laptop Dell XPS - cần gấp trong hôm nay cho sự kiện quan trọng,High,Completed
+327,Vũ Đức Anh,Tủ lạnh công nghiệp - ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo,High,Completed
+328,Đặng Ngọc Hà,Tủ lạnh công nghiệp - giao khẩn cấp ngay lập tức khách hàng VIP đang chờ,High,Processing
+329,Công ty Công nghệ Á Châu,"Đặt bộ nồi inox gia dụng, giao hàng chuẩn không cần hỏa tốc",Medium,Completed
+330,Ngô Thanh Long,"Đặt 3 chiếc vali kéo du lịch, giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được",Medium,Pending
+331,Khách sạn Grand Plaza,10 móc treo quần áo nhựa - no hurry budget delivery low priority small items,Low,Completed
+332,Đỗ Thùy Linh,4 chiếc loa bluetooth mini - giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được,Medium,Processing
+333,Trần Quốc Tuấn,15 chiếc bút chì gỗ - hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được,Low,Completed
+334,Khách sạn Grand Plaza,Lô hàng thiết bị y tế - cần gấp trong hôm nay cho sự kiện quan trọng,High,Completed
+335,Khách sạn Grand Plaza,"Đặt 12 đôi tất cotton cơ bản, khách không vội khi nào có chuyến thì gửi giúp",Low,Processing
+336,Ngô Thanh Long,Thiết bị camera an ninh - giao hỏa tốc cho khách VIP khai trương ngày mai,High,Completed
+337,Phạm Lan Hương,"Đặt 10 bình giữ nhiệt inox, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Pending
+338,Ngô Thanh Long,"Đặt 4 quạt đứng điều khiển từ xa, giao hàng mức trung bình theo quy trình chuẩn của kho",Medium,Pending
+339,Khách sạn Grand Plaza,"Đặt 30 túi vải không dệt khuyến mãi, đơn hàng tồn kho thanh lý giao chậm không cần ưu tiên",Low,Processing
+340,Công ty CP Minh Long,10 bộ bàn phím chuột không dây - đơn văn phòng phẩm thông thường giao trong vài ngày tới,Medium,Pending
+341,Bệnh viện Đa khoa Tâm Đức,5 khăn lau bàn đa năng - low cost economy shipping no rush whenever available,Low,Completed
+342,Ngô Thanh Long,"Đặt 50 tờ sticker trang trí, giao chậm tiết kiệm cước phí thấp nhất",Low,Pending
+343,Tập đoàn Thành Công,"Đặt 10 laptop Dell XPS, giao hỏa tốc cho khách VIP khai trương ngày mai",High,Completed
+344,Phạm Minh Dũng,15 chiếc bút chì gỗ - không gấp có thể gom đơn giao vào cuối tháng,Low,Processing
+345,Công ty Công nghệ Á Châu,5 máy photocopy văn phòng - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Pending
+346,Hoàng Thị Em,"Đặt 15 chiếc balo laptop, giao theo tuyến bình thường cho hộ gia đình",Medium,Pending
+347,Nguyễn Thị Khánh,2 ghế xoay văn phòng - giao hàng mức trung bình theo quy trình chuẩn của kho,Medium,Processing
+348,Lý Gia Bảo,"Đặt 5 máy chủ Server HP, giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP",High,Completed
+349,Công ty Công nghệ Á Châu,"Đặt 10 laptop Dell XPS, cực kỳ khẩn cấp cần xử lý ngay để kịp deadline",High,Pending
+350,Phạm Lan Hương,"Đặt hệ thống âm thanh hội trường, ưu tiên xử lý hàng đầu giao ngay sáng mai kịp hội thảo",High,Processing
+351,Đặng Ngọc Hà,"Đặt bộ chén đĩa sứ 20 món, standard shipping delivery within 3 to 5 business days",Medium,Pending
+352,Công ty Công nghệ Á Châu,8 chiếc quạt cầm tay nhựa - no hurry budget delivery low priority small items,Low,Completed
+353,Siêu thị Xanh Mart,5 khăn lau bàn đa năng - đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần,Low,Completed
+354,Công ty Công nghệ Á Châu,25 túi zip đựng đồ nhỏ - đơn hàng khuyến mãi thanh lý không vội,Low,Pending
+355,Siêu thị Xanh Mart,"Đặt 20 móc khóa nhựa lưu niệm, low cost economy shipping no rush whenever available",Low,Pending
+356,Công ty TNHH Sao Việt,10 miếng dán màn hình giá rẻ - đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được,Low,Completed
+357,Trần Quốc Tuấn,10 bộ bàn phím chuột không dây - đơn hàng tiêu chuẩn giao giờ hành chính,Medium,Processing
+358,Nguyễn Thị Khánh,"Đặt 20 cuốn sổ tay ghi chép, đơn đặt hàng thông thường giao tận nơi trong 4 ngày",Medium,Processing
+359,Công ty TNHH Sao Việt,"Đặt 4 quạt đứng điều khiển từ xa, đơn hàng tiêu chuẩn giao giờ hành chính",Medium,Processing
+360,Ngô Thanh Long,"Đặt 3 chiếc hộp đựng đồ mini thanh lý, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Completed
+361,Công ty CP Minh Long,Bộ dụng cụ sửa chữa gia đình - normal priority standard order for regular customer,Medium,Completed
+362,Nguyễn Văn An,"Đặt bộ thiết bị livestream chuyên nghiệp, high priority urgent shipment needed immediately today",High,Pending
+363,Nhà hàng Hương Sen,"Đặt 6 chiếc lược chải tóc nhựa, không gấp có thể gom đơn giao vào cuối tháng",Low,Pending
+364,Vũ Đức Anh,"Đặt 4 chiếc loa bluetooth mini, vận chuyển thường trong tuần này cho văn phòng",Medium,Pending
+365,Công ty TNHH Sao Việt,"Đặt bộ dụng cụ sửa chữa gia đình, standard shipping delivery within 3 to 5 business days",Medium,Completed
+366,Siêu thị Xanh Mart,"Đặt bộ dụng cụ sửa chữa gia đình, giao hàng chuẩn không cần hỏa tốc",Medium,Completed
+367,Tập đoàn Thành Công,"Đặt 10 cuộn băng keo đóng hàng, cheap clearance items slow delivery whenever convenient",Low,Pending
+368,Trần Thị Bình,5 chiếc đèn bàn học chống cận - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Pending
+369,Bệnh viện Đa khoa Tâm Đức,"Đặt 4 chiếc loa bluetooth mini, standard shipping delivery within 3 to 5 business days",Medium,Processing
+370,Công ty CP Minh Long,20 màn hình gaming 4K - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Processing
+371,Tập đoàn Thành Công,"Đặt 15 chiếc balo laptop, vận chuyển gói tiêu chuẩn phí ship bình thường",Medium,Pending
+372,Công ty CP Minh Long,20 màn hình gaming 4K - giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP,High,Completed
+373,Phạm Lan Hương,"Đặt 3 chiếc hộp đựng đồ mini thanh lý, no hurry budget delivery low priority small items",Low,Completed
+374,Dương Mai Phương,10 máy in laser tốc độ cao - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Pending
+375,Vũ Đức Anh,20 bao lì xì giấy - low cost economy shipping no rush whenever available,Low,Processing
+376,Siêu thị Xanh Mart,"Đặt 2 bàn làm việc gỗ công nghiệp, standard shipping delivery within 3 to 5 business days",Medium,Processing
+377,Trần Thị Bình,3 chiếc hộp đựng đồ mini thanh lý - giao hàng tiết kiệm thời gian thoải mái không cần gấp,Low,Pending
+378,Phạm Lan Hương,Bộ chén đĩa sứ 20 món - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Processing
+379,Ngô Thanh Long,3 máy lọc không khí gia đình - giao bình thường vào tuần sau theo lịch định kỳ,Medium,Processing
+380,Hoàng Thị Em,Hệ thống âm thanh hội trường - giao khẩn cấp ngay lập tức khách hàng VIP đang chờ,High,Pending
+381,Nguyễn Thị Khánh,4 miếng lót chuột phổ thông - không gấp có thể gom đơn giao vào cuối tháng,Low,Processing
+382,Vũ Đức Anh,"Đặt 15 chiếc balo laptop, regular order normal delivery next week during office hours",Medium,Pending
+383,Nhà hàng Hương Sen,"Đặt 50 phần quà sự kiện, rush order same-day delivery critical priority for executive",High,Processing
+384,Công ty Công nghệ Á Châu,10 hộp mực in văn phòng - normal priority standard order for regular customer,Medium,Processing
+385,Dương Mai Phương,2 bàn làm việc gỗ công nghiệp - đơn hàng tiêu chuẩn giao giờ hành chính,Medium,Pending
+386,Khách sạn Grand Plaza,"Đặt 3 máy lọc không khí gia đình, đơn đặt hàng thông thường giao tận nơi trong 4 ngày",Medium,Processing
+387,Trường Quốc tế Horizon,Tủ lạnh công nghiệp - giao hỏa tốc cho khách VIP khai trương ngày mai,High,Pending
+388,Khách sạn Grand Plaza,"Đặt 20 ghế công thái học, cần gấp trong hôm nay cho sự kiện quan trọng",High,Processing
+389,Phạm Minh Dũng,8 chiếc kẹp tài liệu nhựa - đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần,Low,Pending
+390,Đỗ Thùy Linh,"Đặt 10 cuộn băng keo đóng hàng, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Completed
+391,Khách sạn Grand Plaza,"Đặt 10 hộp mực in văn phòng, giao hàng mức trung bình theo quy trình chuẩn của kho",Medium,Completed
+392,Lê Hoàng Cường,Bộ thiết bị livestream chuyên nghiệp - giao hàng hỏa tốc nội thành ngay trong ngày,High,Pending
+393,Công ty TNHH Sao Việt,5 máy photocopy văn phòng - đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động,High,Processing
+394,Công ty Công nghệ Á Châu,"Đặt 5 khăn lau bàn đa năng, đơn hàng khuyến mãi thanh lý không vội",Low,Completed
+395,Bệnh viện Đa khoa Tâm Đức,"Đặt 10 laptop Dell XPS, rush order same-day delivery critical priority for executive",High,Completed
+396,Công ty CP Minh Long,2 bàn làm việc gỗ công nghiệp - giao hàng chuẩn không cần hỏa tốc,Medium,Completed
+397,Hoàng Thị Em,"Đặt 6 chiếc lược chải tóc nhựa, hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được",Low,Processing
+398,Phạm Minh Dũng,"Đặt 10 miếng dán màn hình giá rẻ, giao hàng tiết kiệm thời gian thoải mái không cần gấp",Low,Processing
+399,Trường Quốc tế Horizon,30 túi vải không dệt khuyến mãi - đơn hàng khuyến mãi thanh lý không vội,Low,Pending
+400,Tập đoàn Thành Công,3 chiếc hộp đựng đồ mini thanh lý - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Processing
+401,Trường Quốc tế Horizon,"Đặt 5 thùng giấy A4 văn phòng, regular order normal delivery next week during office hours",Medium,Completed
+402,Bùi Quốc Huy,Bộ thiết bị livestream chuyên nghiệp - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Pending
+403,Nguyễn Văn An,"Đặt 5 chiếc đèn bàn học chống cận, giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được",Medium,Pending
+404,Dương Mai Phương,"Đặt 6 chiếc cốc nhựa uống nước, hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được",Low,Pending
+405,Đỗ Thùy Linh,"Đặt 20 ghế công thái học, giao hàng hỏa tốc nội thành ngay trong ngày",High,Processing
+406,Trường Quốc tế Horizon,"Đặt 50 tờ sticker trang trí, hàng giá rẻ không gấp lúc nào tiện thì giao",Low,Pending
+407,Nguyễn Thị Khánh,Lô mỹ phẩm cao cấp - rush order same-day delivery critical priority for executive,High,Completed
+408,Nguyễn Thị Khánh,6 chiếc ấm siêu tốc - regular order normal delivery next week during office hours,Medium,Completed
+409,Vũ Đức Anh,5 tấm thảm trải sàn phòng khách - đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn,Medium,Processing
+410,Trần Thị Bình,"Đặt 20 móc khóa nhựa lưu niệm, đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được",Low,Pending
+411,Nhà hàng Hương Sen,5 khăn lau bàn đa năng - khách không vội khi nào có chuyến thì gửi giúp,Low,Processing
+412,Dương Mai Phương,20 bao lì xì giấy - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Completed
+413,Vũ Đức Anh,"Đặt 20 ghế công thái học, rush order same-day delivery critical priority for executive",High,Processing
+414,Đỗ Thùy Linh,3 máy lọc không khí gia đình - vận chuyển gói tiêu chuẩn phí ship bình thường,Medium,Pending
+415,Bùi Quốc Huy,8 chiếc kẹp tài liệu nhựa - đơn hàng khuyến mãi thanh lý không vội,Low,Processing
+416,Trần Quốc Tuấn,100 hộp bánh trung thu đặc biệt - cần giao gấp ngay lập tức không được trễ hẹn VIP,High,Processing
+417,Bùi Quốc Huy,"Đặt 10 móc treo quần áo nhựa, cheap clearance items slow delivery whenever convenient",Low,Completed
+418,Dương Mai Phương,"Đặt 10 miếng dán màn hình giá rẻ, hàng giá rẻ không gấp lúc nào tiện thì giao",Low,Pending
+419,Bùi Quốc Huy,"Đặt 8 chiếc kẹp tài liệu nhựa, không cần giao nhanh cứ đi tuyến tiết kiệm nhất",Low,Pending
+420,Dương Mai Phương,"Đặt 10 móc treo quần áo nhựa, không gấp có thể gom đơn giao vào cuối tháng",Low,Completed
+421,Công ty Công nghệ Á Châu,"Đặt 15 chiếc balo laptop, giao bình thường vào tuần sau theo lịch định kỳ",Medium,Pending
+422,Vũ Đức Anh,3 máy lọc không khí gia đình - giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được,Medium,Pending
+423,Đỗ Thùy Linh,"Đặt bộ chén đĩa sứ 20 món, giao tiêu chuẩn cuối tuần hoặc đầu tuần tới đều được",Medium,Pending
+424,Đỗ Thùy Linh,20 điện thoại iPhone Pro Max - yêu cầu giao nhanh nhất có thể trước 17h chiều nay,High,Pending
+425,Trần Thị Bình,6 chiếc lược chải tóc nhựa - đơn hàng khuyến mãi thanh lý không vội,Low,Completed
+426,Tập đoàn Thành Công,"Đặt 8 bộ tai nghe chụp tai, vận chuyển thường trong tuần này cho văn phòng",Medium,Pending
+427,Công ty Công nghệ Á Châu,"Đặt 5 thùng giấy A4 văn phòng, đơn văn phòng phẩm thông thường giao trong vài ngày tới",Medium,Completed
+428,Bùi Quốc Huy,5 máy chủ Server HP - đơn hàng ưu tiên cao cho đối tác chiến lược cần gấp,High,Processing
+429,Đặng Ngọc Hà,8 chiếc kẹp tài liệu nhựa - hàng tặng kèm khuyến mãi giá rẻ giao sau cũng được,Low,Processing
+430,Tập đoàn Thành Công,"Đặt bộ dụng cụ sửa chữa gia đình, vận chuyển thường trong tuần này cho văn phòng",Medium,Pending
+431,Công ty TNHH Sao Việt,15 chiếc bút chì gỗ - đơn hàng nhỏ lẻ không ưu tiên giao trong 1 đến 2 tuần,Low,Completed
+432,Trường Quốc tế Horizon,6 chiếc ấm siêu tốc - standard shipping delivery within 3 to 5 business days,Medium,Completed
+433,Nguyễn Văn An,12 đôi tất cotton cơ bản - không gấp có thể gom đơn giao vào cuối tháng,Low,Pending
+434,Bệnh viện Đa khoa Tâm Đức,"Đặt 8 bộ tai nghe chụp tai, đơn hàng định kỳ hàng tháng giao đúng tiêu chuẩn",Medium,Pending
+435,Siêu thị Xanh Mart,6 chiếc ấm siêu tốc - đơn đặt hàng thông thường giao tận nơi trong 4 ngày,Medium,Completed
+436,Bệnh viện Đa khoa Tâm Đức,12 hộp bút bi và văn phòng phẩm - đơn văn phòng phẩm thông thường giao trong vài ngày tới,Medium,Pending
+437,Công ty TNHH Sao Việt,15 cục tẩy văn phòng - khách không vội khi nào có chuyến thì gửi giúp,Low,Completed
+438,Tập đoàn Thành Công,"Đặt 3 máy lọc không khí gia đình, giao theo tuyến bình thường cho hộ gia đình",Medium,Completed
+439,Đỗ Thùy Linh,"Đặt bộ nồi inox gia dụng, giao theo tuyến bình thường cho hộ gia đình",Medium,Processing
+440,Đỗ Thùy Linh,"Đặt 8 chiếc kẹp tài liệu nhựa, không gấp có thể gom đơn giao vào cuối tháng",Low,Processing
+441,Công ty CP Minh Long,20 cuốn sổ tay ghi chép - giao bình thường vào tuần sau theo lịch định kỳ,Medium,Processing
+442,Bùi Quốc Huy,20 bao lì xì giấy - không gấp có thể gom đơn giao vào cuối tháng,Low,Pending
+443,Trần Quốc Tuấn,8 chiếc quạt cầm tay nhựa - đồ dùng nhỏ lẻ giá rẻ giao lúc nào cũng được,Low,Processing
+444,Đặng Ngọc Hà,50 tờ sticker trang trí - không cần giao nhanh cứ đi tuyến tiết kiệm nhất,Low,Pending
+445,Trần Thị Bình,"Đặt 5 tấm thảm trải sàn phòng khách, vận chuyển thường trong tuần này cho văn phòng",Medium,Completed
+446,Bùi Quốc Huy,100 hộp bánh trung thu đặc biệt - giao siêu tốc trong 2 giờ cho khách hàng doanh nghiệp VIP,High,Processing
+447,Công ty Công nghệ Á Châu,10 bộ bàn phím chuột không dây - regular order normal delivery next week during office hours,Medium,Completed
+448,Trần Quốc Tuấn,"Đặt 10 miếng dán màn hình giá rẻ, chọn gói vận chuyển siêu tiết kiệm chậm cũng được",Low,Processing
+449,Trường Quốc tế Horizon,"Đặt 2 bàn làm việc gỗ công nghiệp, đơn đặt hàng thông thường giao tận nơi trong 4 ngày",Medium,Processing
+450,Nguyễn Thị Khánh,"Đặt 10 máy in laser tốc độ cao, đơn khẩn cấp bổ sung cho dây chuyền đang dừng hoạt động",High,Completed
