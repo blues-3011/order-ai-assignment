@@ -28,6 +28,7 @@ logger = logging.getLogger("order_ai_app")
 MODEL_PATH = BASE_DIR / "model" / "priority_model.pkl"
 TEMPLATES_DIR = BASE_DIR / "templates"
 OPENAI_API_URL = "https://api.openai.com/v1/chat/completions"
+GEMINI_OPENAI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 
 templates = Jinja2Templates(directory=str(TEMPLATES_DIR))
 priority_model = None
@@ -84,14 +85,34 @@ app = FastAPI(
 async def draft_email_task(
     order_id: int, customer_name: str, product_description: str
 ) -> None:
-    """Tác vụ nền gọi OpenAI API soạn email cho đơn hàng High và lưu vào order_logs."""
-    api_key = os.getenv("OPENAI_API_KEY", "").strip()
+    """Tác vụ nền gọi OpenAI-compatible API soạn email cho đơn hàng High và lưu vào order_logs."""
+    env_file = BASE_DIR / ".env"
+    if env_file.exists():
+        load_dotenv(env_file, override=True)
+
+    api_key = (os.getenv("OPENAI_API_KEY") or os.getenv("LLM_API_KEY") or "").strip()
     if not api_key:
         logger.warning(
-            "Bỏ qua soạn email cho đơn #%s vì chưa cấu hình OPENAI_API_KEY trong .env.",
+            "Bỏ qua soạn email cho đơn #%s vì chưa cấu hình OPENAI_API_KEY / LLM_API_KEY trong .env.",
             order_id,
         )
         return
+
+    model_name = (os.getenv("LLM_MODEL") or os.getenv("OPENAI_MODEL") or "").strip()
+    api_url = os.getenv("LLM_API_URL", "").strip()
+
+    if not api_url:
+        is_gemini_key = api_key.startswith(("AQ.", "AIza"))
+        if model_name.lower().startswith("gemini") or is_gemini_key:
+            api_url = GEMINI_OPENAI_URL
+            if not model_name:
+                model_name = "gemini-2.5-flash"
+        else:
+            api_url = OPENAI_API_URL
+            if not model_name:
+                model_name = "gpt-4o-mini"
+    elif not model_name:
+        model_name = "gpt-4o-mini"
 
     prompt = (
         f"Hãy đóng vai bộ phận Chăm sóc Khách hàng cao cấp, viết một email phản hồi chuyên nghiệp "
@@ -104,7 +125,7 @@ async def draft_email_task(
     )
 
     payload = {
-        "model": "gpt-4o-mini",
+        "model": model_name,
         "messages": [
             {
                 "role": "system",
@@ -113,7 +134,7 @@ async def draft_email_task(
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.5,
-        "max_tokens": 450,
+        "max_tokens": 1500,
     }
     headers = {
         "Authorization": f"Bearer {api_key}",
@@ -122,14 +143,14 @@ async def draft_email_task(
 
     try:
         async with httpx.AsyncClient(timeout=30.0) as client:
-            response = await client.post(OPENAI_API_URL, json=payload, headers=headers)
+            response = await client.post(api_url, json=payload, headers=headers)
             response.raise_for_status()
             data = response.json()
 
         email_content = data["choices"][0]["message"]["content"].strip()
-        logger.info("OpenAI đã soạn xong email cho đơn hàng #%s.", order_id)
+        logger.info("AI (%s) đã soạn xong email cho đơn hàng #%s.", model_name, order_id)
     except Exception:
-        logger.exception("Lỗi khi gọi OpenAI API cho đơn hàng #%s.", order_id)
+        logger.exception("Lỗi khi gọi AI API cho đơn hàng #%s.", order_id)
         return
 
     # Bắt buộc mở phiên DB mới bên trong BackgroundTasks và đóng trong khối finally
